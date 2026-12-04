@@ -16,10 +16,10 @@
     .card { background: white; border-radius: 8px; padding: 20px; margin-bottom: 16px;
              box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
     .status-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-    .status-dot { width: 16px; height: 16px; border-radius: 50%; background: #9E9E9E;
+    .status-dot { width: 16px; height: 16px; border-radius: 50%; background: #4CAF50;
                     }
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
-    .status-label { font-size: 1.2em; font-weight: 600; color: #9E9E9E; }
+    .status-label { font-size: 1.2em; font-weight: 600; color: #4CAF50; }
     .meta { color: #888; font-size: 0.85em; margin-top: 4px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
              gap: 12px; margin-top: 12px; }
@@ -43,23 +43,23 @@
     <div class="status-header">
         <div class="status-dot"></div>
         <div>
-            <div class="status-label">Keine Updates nötig</div>
-            <div class="meta">Keine neuen Filings gefunden, 36 neue Registrierungen</div>
+            <div class="status-label">Abgeschlossen</div>
+            <div class="meta">22 Firmen aktualisiert, 1,238 Facts, 18 neue Registrierungen in 34s</div>
         </div>
     </div>
     <div class="meta">
-        Zeitstempel: 2026-12-03T04:00:56 &nbsp;|&nbsp;
-        Referenzdatum: 2026-12-03 &nbsp;|&nbsp;
-        Letzter Sync: 2026-12-02
+        Zeitstempel: 2026-12-04T04:01:53 &nbsp;|&nbsp;
+        Referenzdatum: 2026-12-04 &nbsp;|&nbsp;
+        Letzter Sync: 2026-12-03
         
     </div>
     <div class="grid">
-        <div class="metric"><div class="value">0</div><div class="label">Neue Filings</div></div>
-        <div class="metric"><div class="value">0</div><div class="label">Zu aktualisieren</div></div>
-        <div class="metric"><div class="value">0</div><div class="label">Aktualisiert</div></div>
-        <div class="metric"><div class="value">0</div><div class="label">Facts geladen</div></div>
-        <div class="metric"><div class="value">6</div><div class="label">Neue Ticker</div></div>
-        <div class="metric"><div class="value">36</div><div class="label">Neue Registrierungen</div></div>
+        <div class="metric"><div class="value">28</div><div class="label">Neue Filings</div></div>
+        <div class="metric"><div class="value">22</div><div class="label">Zu aktualisieren</div></div>
+        <div class="metric"><div class="value">22</div><div class="label">Aktualisiert</div></div>
+        <div class="metric"><div class="value">1,238</div><div class="label">Facts geladen</div></div>
+        <div class="metric"><div class="value">0</div><div class="label">Neue Ticker</div></div>
+        <div class="metric"><div class="value">18</div><div class="label">Neue Registrierungen</div></div>
         <div class="metric"><div class="value">0</div><div class="label">Fehler</div></div>
     </div>
 </div>
@@ -71,9 +71,9 @@
         <div class="metric"><div class="value">11,358</div><div class="label">Registrierte Ticker</div></div>
         <div class="metric"><div class="value">8,811</div><div class="label">Unternehmen</div></div>
         <div class="metric"><div class="value">5,956</div><div class="label">Mit Bewegungsdaten</div></div>
-        <div class="metric"><div class="value">8,494,135</div><div class="label">Financial Facts</div></div>
-        <div class="metric"><div class="value">74,005</div><div class="label">Registration Filings</div></div>
-        <div class="metric"><div class="value">2026-12-01</div><div class="label">Letztes Filing</div></div>
+        <div class="metric"><div class="value">8,495,373</div><div class="label">Financial Facts</div></div>
+        <div class="metric"><div class="value">74,023</div><div class="label">Registration Filings</div></div>
+        <div class="metric"><div class="value">2026-12-03</div><div class="label">Letztes Filing</div></div>
         <div class="metric"><div class="value">2148.4 MB</div><div class="label">DB-Größe</div></div>
     </div>
 </div>
@@ -91,6 +91,13 @@
             <th style="text-align:right">Facts</th>
         </tr>
         <tr>
+            <td>2026-12-04T04:01:19</td>
+            <td>2026-12-04 03:01:53</td>
+            <td>delta_update</td>
+            <td><span style="color:#4CAF50;font-weight:bold">done</span></td>
+            <td style="text-align:right">22</td>
+            <td style="text-align:right">1,238</td>
+        </tr><tr>
             <td>2026-12-03T04:00:56</td>
             <td>2026-12-03 03:00:56</td>
             <td>delta_update</td>
@@ -223,22 +230,15 @@
             <td><span style="color:#4CAF50;font-weight:bold">done</span></td>
             <td style="text-align:right">381</td>
             <td style="text-align:right">16,310</td>
-        </tr><tr>
-            <td>2026-11-06T04:00:34</td>
-            <td>2026-11-06 04:20:24</td>
-            <td>delta_update</td>
-            <td><span style="color:#4CAF50;font-weight:bold">done</span></td>
-            <td style="text-align:right">599</td>
-            <td style="text-align:right">28,530</td>
         </tr>
     </table>
 </div>
 
 <div class="footer">
     <a href="index.html" style="color:#2196F3;text-decoration:none">Dashboard</a>
-    &nbsp;|&nbsp; <a href="details.html?v=1796266878" style="color:#2196F3;text-decoration:none">Update-Details</a>
-    &nbsp;|&nbsp; <a href="ipo.html?v=1796266878" style="color:#2196F3;text-decoration:none">IPO Monitor</a>
-    &nbsp;|&nbsp; Auto-Refresh alle 30 Sekunden &nbsp;|&nbsp; Seite generiert: 2026-12-03 04:01:18
+    &nbsp;|&nbsp; <a href="details.html?v=1796353335" style="color:#2196F3;text-decoration:none">Update-Details</a>
+    &nbsp;|&nbsp; <a href="ipo.html?v=1796353335" style="color:#2196F3;text-decoration:none">IPO Monitor</a>
+    &nbsp;|&nbsp; Auto-Refresh alle 30 Sekunden &nbsp;|&nbsp; Seite generiert: 2026-12-04 04:02:15
 </div>
 
 </div>

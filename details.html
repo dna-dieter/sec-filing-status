@@ -81,6 +81,20 @@ window.addEventListener('pageshow', function(e) {
 
 
         <div class="card">
+            <div class="sync-header " onclick="toggleSync(this)" style="cursor:pointer">
+                <span class="sync-toggle">&#9654;</span>
+                <span style="color:#4CAF50;font-weight:bold">done</span>
+                <span class="meta">2026-12-31T04:00 — 2026-12-31 03:00</span>
+                <span class="meta">0 Firmen, 0 neue Facts</span>
+            </div>
+            <div class="sync-body" style="display:none">
+                <table class="details-table">
+                    <tr><th>Ticker</th><th>Unternehmen</th><th style="text-align:right">Public Float</th><th>Form</th><th>Zeitstempel</th></tr>
+                    <tr><td colspan="6" style="color:#aaa;text-align:center">Keine neuen Facts in diesem Lauf</td></tr>
+                </table>
+            </div>
+        </div>
+        <div class="card">
             <div class="sync-header open" onclick="toggleSync(this)" style="cursor:pointer">
                 <span class="sync-toggle">&#9660;</span>
                 <span style="color:#4CAF50;font-weight:bold">done</span>
@@ -93,7 +107,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1314052&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AVXL</b></a>
+                        <a href="company.html?cik=1314052&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AVXL</b></a>
                     </td>
                     <td>ANAVEX LIFE SCIENCES CORP.</td>
                     <td style="text-align:right;color:#888">279M</td>
@@ -289,7 +303,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=40570&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>JOB</b></a>
+                        <a href="company.html?cik=40570&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>JOB</b></a>
                     </td>
                     <td>GEE Group Inc.</td>
                     <td style="text-align:right;color:#888">22M</td>
@@ -499,7 +513,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1435064&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CETX</b></a>
+                        <a href="company.html?cik=1435064&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CETX</b></a>
                     </td>
                     <td>CEMTREX INC</td>
                     <td style="text-align:right;color:#888">6M</td>
@@ -751,7 +765,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=717954&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>UNF</b></a>
+                        <a href="company.html?cik=717954&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>UNF</b></a>
                     </td>
                     <td>UNIFIRST CORP</td>
                     <td style="text-align:right;color:#888">3.4B</td>
@@ -772,7 +786,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2000410&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>EURK</b></a>
+                        <a href="company.html?cik=2000410&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>EURK</b></a>
                     </td>
                     <td>Eureka Acquisition Corp</td>
                     <td style="text-align:right;color:#888">33M</td>
@@ -1486,7 +1500,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2061626&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TSUI</b></a>
+                        <a href="company.html?cik=2061626&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TSUI</b></a>
                     </td>
                     <td>21Shares Sui ETF</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -1584,7 +1598,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1726978&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GSHD</b></a>
+                        <a href="company.html?cik=1726978&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GSHD</b></a>
                     </td>
                     <td>Goosehead Insurance, Inc.</td>
                     <td style="text-align:right;color:#888">2.7B</td>
@@ -3110,7 +3124,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2040127&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KRMN</b></a>
+                        <a href="company.html?cik=2040127&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KRMN</b></a>
                     </td>
                     <td>Karman Holdings Inc.</td>
                     <td style="text-align:right;color:#888">2.6B</td>
@@ -3131,7 +3145,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=783412&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DJCO</b></a>
+                        <a href="company.html?cik=783412&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DJCO</b></a>
                     </td>
                     <td>DAILY JOURNAL CORP</td>
                     <td style="text-align:right;color:#888">664M</td>
@@ -3376,7 +3390,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1590715&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AREC</b></a>
+                        <a href="company.html?cik=1590715&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AREC</b></a>
                     </td>
                     <td>American Resources Corp</td>
                     <td style="text-align:right;color:#888">64M</td>
@@ -3565,7 +3579,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1471727&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SRXH</b></a>
+                        <a href="company.html?cik=1471727&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SRXH</b></a>
                     </td>
                     <td>SRX Global Inc.</td>
                     <td style="text-align:right;color:#888">53M</td>
@@ -3817,7 +3831,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1855467&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MOBX</b></a>
+                        <a href="company.html?cik=1855467&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MOBX</b></a>
                     </td>
                     <td>MOBIX LABS, INC</td>
                     <td style="text-align:right;color:#888">31M</td>
@@ -5217,7 +5231,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1506251&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CTXR</b></a>
+                        <a href="company.html?cik=1506251&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CTXR</b></a>
                     </td>
                     <td>Citius Pharmaceuticals, Inc.</td>
                     <td style="text-align:right;color:#888">20M</td>
@@ -5455,7 +5469,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1378140&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OPTT</b></a>
+                        <a href="company.html?cik=1378140&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OPTT</b></a>
                     </td>
                     <td>Ocean Power Technologies, Inc.</td>
                     <td style="text-align:right;color:#888">19M</td>
@@ -5896,7 +5910,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1851484&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CTOR</b></a>
+                        <a href="company.html?cik=1851484&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CTOR</b></a>
                     </td>
                     <td>CITIUS ONCOLOGY, INC.</td>
                     <td style="text-align:right;color:#888">17M</td>
@@ -6148,7 +6162,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1378590&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BLIN</b></a>
+                        <a href="company.html?cik=1378590&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BLIN</b></a>
                     </td>
                     <td>Bridgeline Digital, Inc.</td>
                     <td style="text-align:right;color:#888">10M</td>
@@ -6435,7 +6449,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2064314&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TDOG</b></a>
+                        <a href="company.html?cik=2064314&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TDOG</b></a>
                     </td>
                     <td>21Shares Dogecoin ETF</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -6505,7 +6519,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2096362&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AIAI</b></a>
+                        <a href="company.html?cik=2096362&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AIAI</b></a>
                     </td>
                     <td>AIAI Holdings Corp</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -7065,7 +7079,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=723531&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PAYX</b></a>
+                        <a href="company.html?cik=723531&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PAYX</b></a>
                     </td>
                     <td>PAYCHEX INC</td>
                     <td style="text-align:right;color:#888">36.0B</td>
@@ -7492,7 +7506,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1170010&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KMX</b></a>
+                        <a href="company.html?cik=1170010&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KMX</b></a>
                     </td>
                     <td>CARMAX INC</td>
                     <td style="text-align:right;color:#888">9.1B</td>
@@ -7877,7 +7891,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=357294&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HOV</b></a>
+                        <a href="company.html?cik=357294&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HOV</b></a>
                     </td>
                     <td>HOVNANIAN ENTERPRISES INC</td>
                     <td style="text-align:right;color:#888">511M</td>
@@ -8122,7 +8136,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1842556&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>EONR</b></a>
+                        <a href="company.html?cik=1842556&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>EONR</b></a>
                     </td>
                     <td>EON Resources Inc.</td>
                     <td style="text-align:right;color:#888">11M</td>
@@ -8612,7 +8626,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1023994&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OLOX</b></a>
+                        <a href="company.html?cik=1023994&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OLOX</b></a>
                     </td>
                     <td>OLENOX INDUSTRIES INC.</td>
                     <td style="text-align:right;color:#888">8M</td>
@@ -9018,7 +9032,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1358190&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ITP</b></a>
+                        <a href="company.html?cik=1358190&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ITP</b></a>
                     </td>
                     <td>IT TECH PACKAGING, INC.</td>
                     <td style="text-align:right;color:#888">3M</td>
@@ -9396,7 +9410,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1090872&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>A</b></a>
+                        <a href="company.html?cik=1090872&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>A</b></a>
                     </td>
                     <td>AGILENT TECHNOLOGIES, INC.</td>
                     <td style="text-align:right;color:#888">25.9B</td>
@@ -9746,7 +9760,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=836690&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ISSC</b></a>
+                        <a href="company.html?cik=836690&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ISSC</b></a>
                     </td>
                     <td>INNOVATIVE SOLUTIONS & SUPPORT INC</td>
                     <td style="text-align:right;color:#888">347M</td>
@@ -10061,7 +10075,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=740664&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RFIL</b></a>
+                        <a href="company.html?cik=740664&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RFIL</b></a>
                     </td>
                     <td>R F INDUSTRIES LTD</td>
                     <td style="text-align:right;color:#888">132M</td>
@@ -10313,7 +10327,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=356037&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CSPI</b></a>
+                        <a href="company.html?cik=356037&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CSPI</b></a>
                     </td>
                     <td>CSP INC /MA/</td>
                     <td style="text-align:right;color:#888">62M</td>
@@ -10579,7 +10593,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1674440&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>YYAI</b></a>
+                        <a href="company.html?cik=1674440&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>YYAI</b></a>
                     </td>
                     <td>AIRWA INC.</td>
                     <td style="text-align:right;color:#888">43M</td>
@@ -10957,7 +10971,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1041859&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PLCE</b></a>
+                        <a href="company.html?cik=1041859&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PLCE</b></a>
                     </td>
                     <td>Childrens Place, Inc.</td>
                     <td style="text-align:right;color:#888">38M</td>
@@ -11377,7 +11391,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1752828&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CELU</b></a>
+                        <a href="company.html?cik=1752828&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CELU</b></a>
                     </td>
                     <td>Celularity Inc</td>
                     <td style="text-align:right;color:#888">28M</td>
@@ -11755,7 +11769,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1378140&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OPTT</b></a>
+                        <a href="company.html?cik=1378140&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OPTT</b></a>
                     </td>
                     <td>Ocean Power Technologies, Inc.</td>
                     <td style="text-align:right;color:#888">19M</td>
@@ -12049,7 +12063,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1961847&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>INHD</b></a>
+                        <a href="company.html?cik=1961847&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>INHD</b></a>
                     </td>
                     <td>INNO HOLDINGS INC.</td>
                     <td style="text-align:right;color:#888">8M</td>
@@ -12322,7 +12336,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=723125&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MU</b></a>
+                        <a href="company.html?cik=723125&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MU</b></a>
                     </td>
                     <td>MICRON TECHNOLOGY INC</td>
                     <td style="text-align:right;color:#888">368.1B</td>
@@ -12637,7 +12651,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=866787&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AZO</b></a>
+                        <a href="company.html?cik=866787&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AZO</b></a>
                     </td>
                     <td>AUTOZONE INC</td>
                     <td style="text-align:right;color:#888">62.2B</td>
@@ -12924,7 +12938,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=794170&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TOL</b></a>
+                        <a href="company.html?cik=794170&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TOL</b></a>
                     </td>
                     <td>Toll Brothers, Inc.</td>
                     <td style="text-align:right;color:#888">13.2B</td>
@@ -13218,7 +13232,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1070235&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BB</b></a>
+                        <a href="company.html?cik=1070235&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BB</b></a>
                     </td>
                     <td>BLACKBERRY Ltd</td>
                     <td style="text-align:right;color:#888">2.3B</td>
@@ -13554,7 +13568,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=107687&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>WGO</b></a>
+                        <a href="company.html?cik=107687&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>WGO</b></a>
                     </td>
                     <td>WINNEBAGO INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">1.1B</td>
@@ -13890,7 +13904,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=866729&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SCHL</b></a>
+                        <a href="company.html?cik=866729&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SCHL</b></a>
                     </td>
                     <td>SCHOLASTIC CORP</td>
                     <td style="text-align:right;color:#888">707M</td>
@@ -14303,7 +14317,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=38264&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>FWDI</b></a>
+                        <a href="company.html?cik=38264&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>FWDI</b></a>
                     </td>
                     <td>Forward Industries, Inc.</td>
                     <td style="text-align:right;color:#888">261M</td>
@@ -14555,7 +14569,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1320350&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LNSR</b></a>
+                        <a href="company.html?cik=1320350&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LNSR</b></a>
                     </td>
                     <td>LENSAR, Inc.</td>
                     <td style="text-align:right;color:#888">113M</td>
@@ -14821,7 +14835,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1337068&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MGYR</b></a>
+                        <a href="company.html?cik=1337068&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MGYR</b></a>
                     </td>
                     <td>Magyar Bancorp, Inc.</td>
                     <td style="text-align:right;color:#888">112M</td>
@@ -15031,7 +15045,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1649989&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OTLK</b></a>
+                        <a href="company.html?cik=1649989&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OTLK</b></a>
                     </td>
                     <td>Outlook Therapeutics, Inc.</td>
                     <td style="text-align:right;color:#888">18M</td>
@@ -15290,7 +15304,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=82473&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>IHT</b></a>
+                        <a href="company.html?cik=82473&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>IHT</b></a>
                     </td>
                     <td>INNSUITES HOSPITALITY TRUST</td>
                     <td style="text-align:right;color:#888">4M</td>
@@ -15619,7 +15633,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1467373&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ACN</b></a>
+                        <a href="company.html?cik=1467373&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ACN</b></a>
                     </td>
                     <td>Accenture plc</td>
                     <td style="text-align:right;color:#888">128.3B</td>
@@ -15899,7 +15913,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1500198&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NMTC</b></a>
+                        <a href="company.html?cik=1500198&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NMTC</b></a>
                     </td>
                     <td>NEUROONE MEDICAL TECHNOLOGIES Corp</td>
                     <td style="text-align:right;color:#888">38M</td>
@@ -16179,7 +16193,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1730168&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AVGO</b></a>
+                        <a href="company.html?cik=1730168&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AVGO</b></a>
                     </td>
                     <td>Broadcom Inc.</td>
                     <td style="text-align:right;color:#888">2,000.0B</td>
@@ -16487,7 +16501,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=909832&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>COST</b></a>
+                        <a href="company.html?cik=909832&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>COST</b></a>
                     </td>
                     <td>COSTCO WHOLESALE CORP /NEW</td>
                     <td style="text-align:right;color:#888">451.6B</td>
@@ -16788,7 +16802,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=72331&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NDSN</b></a>
+                        <a href="company.html?cik=72331&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NDSN</b></a>
                     </td>
                     <td>NORDSON CORP</td>
                     <td style="text-align:right;color:#888">16.0B</td>
@@ -17117,7 +17131,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=737758&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TTC</b></a>
+                        <a href="company.html?cik=737758&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TTC</b></a>
                     </td>
                     <td>TORO CO</td>
                     <td style="text-align:right;color:#888">9.0B</td>
@@ -17446,7 +17460,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1821806&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LESL</b></a>
+                        <a href="company.html?cik=1821806&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LESL</b></a>
                     </td>
                     <td>Leslie's, Inc.</td>
                     <td style="text-align:right;color:#888">12M</td>
@@ -17712,7 +17726,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1505497&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BRTX</b></a>
+                        <a href="company.html?cik=1505497&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BRTX</b></a>
                     </td>
                     <td>BioRestorative Therapies, Inc.</td>
                     <td style="text-align:right;color:#888">11M</td>
@@ -17978,7 +17992,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1673481&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LTRYW</b></a>
+                        <a href="company.html?cik=1673481&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LTRYW</b></a>
                     </td>
                     <td>Sports Entertainment Gaming Global Corp</td>
                     <td style="text-align:right;color:#888">5M</td>
@@ -18335,7 +18349,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2076192&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>WSTN</b></a>
+                        <a href="company.html?cik=2076192&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>WSTN</b></a>
                     </td>
                     <td>Westin Acquisition Corp</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -18475,7 +18489,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1341439&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ORCL</b></a>
+                        <a href="company.html?cik=1341439&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ORCL</b></a>
                     </td>
                     <td>ORACLE CORP</td>
                     <td style="text-align:right;color:#888">346.8B</td>
@@ -18818,7 +18832,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1505952&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DOMO</b></a>
+                        <a href="company.html?cik=1505952&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DOMO</b></a>
                     </td>
                     <td>DOMO, INC.</td>
                     <td style="text-align:right;color:#888">579M</td>
@@ -19231,7 +19245,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1482541&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BNC</b></a>
+                        <a href="company.html?cik=1482541&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BNC</b></a>
                     </td>
                     <td>CEA Industries Inc.</td>
                     <td style="text-align:right;color:#888">324M</td>
@@ -19700,7 +19714,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=39020&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>FEIM</b></a>
+                        <a href="company.html?cik=39020&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>FEIM</b></a>
                     </td>
                     <td>FREQUENCY ELECTRONICS INC</td>
                     <td style="text-align:right;color:#888">240M</td>
@@ -20092,7 +20106,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2091712&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RFAM</b></a>
+                        <a href="company.html?cik=2091712&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RFAM</b></a>
                     </td>
                     <td>RF Acquisition Corp III</td>
                     <td style="text-align:right;color:#888">104M</td>
@@ -20274,7 +20288,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1397016&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OPXS</b></a>
+                        <a href="company.html?cik=1397016&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OPXS</b></a>
                     </td>
                     <td>Optex Systems Holdings Inc</td>
                     <td style="text-align:right;color:#888">67M</td>
@@ -20540,7 +20554,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1540159&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>EDSA</b></a>
+                        <a href="company.html?cik=1540159&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>EDSA</b></a>
                     </td>
                     <td>Edesa Biotech, Inc.</td>
                     <td style="text-align:right;color:#888">38M</td>
@@ -20736,7 +20750,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1610820&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BCTX</b></a>
+                        <a href="company.html?cik=1610820&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BCTX</b></a>
                     </td>
                     <td>BriaCell Therapeutics Corp.</td>
                     <td style="text-align:right;color:#888">37M</td>
@@ -20932,7 +20946,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=771856&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CSBR</b></a>
+                        <a href="company.html?cik=771856&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CSBR</b></a>
                     </td>
                     <td>CHAMPIONS ONCOLOGY, INC.</td>
                     <td style="text-align:right;color:#888">29M</td>
@@ -21254,7 +21268,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=717720&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VALU</b></a>
+                        <a href="company.html?cik=717720&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VALU</b></a>
                     </td>
                     <td>VALUE LINE INC</td>
                     <td style="text-align:right;color:#888">28M</td>
@@ -21583,7 +21597,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2026353&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ATHR</b></a>
+                        <a href="company.html?cik=2026353&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ATHR</b></a>
                     </td>
                     <td>Aether Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">19M</td>
@@ -21835,7 +21849,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=779544&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ARKR</b></a>
+                        <a href="company.html?cik=779544&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ARKR</b></a>
                     </td>
                     <td>ARK RESTAURANTS CORP</td>
                     <td style="text-align:right;color:#888">16M</td>
@@ -22080,7 +22094,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1468492&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HSCS</b></a>
+                        <a href="company.html?cik=1468492&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HSCS</b></a>
                     </td>
                     <td>HeartSciences Inc.</td>
                     <td style="text-align:right;color:#888">10M</td>
@@ -22444,7 +22458,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1045742&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LIVE</b></a>
+                        <a href="company.html?cik=1045742&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LIVE</b></a>
                     </td>
                     <td>LIVE VENTURES Inc</td>
                     <td style="text-align:right;color:#888">10M</td>
@@ -22696,7 +22710,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=10048&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BRN</b></a>
+                        <a href="company.html?cik=10048&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BRN</b></a>
                     </td>
                     <td>BARNWELL INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">8M</td>
@@ -22885,7 +22899,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1579157&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VNCE</b></a>
+                        <a href="company.html?cik=1579157&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VNCE</b></a>
                     </td>
                     <td>VINCE HOLDING CORP.</td>
                     <td style="text-align:right;color:#888">8M</td>
@@ -23298,7 +23312,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2030522&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MWYN</b></a>
+                        <a href="company.html?cik=2030522&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MWYN</b></a>
                     </td>
                     <td>Marwynn Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">8M</td>
@@ -23697,7 +23711,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1157075&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PMCB</b></a>
+                        <a href="company.html?cik=1157075&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PMCB</b></a>
                     </td>
                     <td>PharmaCyte Biotech, Inc.</td>
                     <td style="text-align:right;color:#888">6M</td>
@@ -24075,7 +24089,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1645590&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HPE</b></a>
+                        <a href="company.html?cik=1645590&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HPE</b></a>
                     </td>
                     <td>Hewlett Packard Enterprise Co</td>
                     <td style="text-align:right;color:#888">37.9B</td>
@@ -24404,7 +24418,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1525769&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PLAY</b></a>
+                        <a href="company.html?cik=1525769&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PLAY</b></a>
                     </td>
                     <td>Dave & Buster's Entertainment, Inc.</td>
                     <td style="text-align:right;color:#888">1.0B</td>
@@ -24796,7 +24810,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1877184&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KMTS</b></a>
+                        <a href="company.html?cik=1877184&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KMTS</b></a>
                     </td>
                     <td>KESTRA MEDICAL TECHNOLOGIES, LTD.</td>
                     <td style="text-align:right;color:#888">619M</td>
@@ -25139,7 +25153,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1872789&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>EMBC</b></a>
+                        <a href="company.html?cik=1872789&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>EMBC</b></a>
                     </td>
                     <td>Embecta Corp.</td>
                     <td style="text-align:right;color:#888">517M</td>
@@ -25496,7 +25510,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2047497&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RAC</b></a>
+                        <a href="company.html?cik=2047497&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RAC</b></a>
                     </td>
                     <td>Rithm Acquisition Corp.</td>
                     <td style="text-align:right;color:#888">239M</td>
@@ -25671,7 +25685,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=65172&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MSB</b></a>
+                        <a href="company.html?cik=65172&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MSB</b></a>
                     </td>
                     <td>MESABI TRUST</td>
                     <td style="text-align:right;color:#888">230M</td>
@@ -25853,7 +25867,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=27093&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>USAU</b></a>
+                        <a href="company.html?cik=27093&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>USAU</b></a>
                     </td>
                     <td>U.S. GOLD CORP.</td>
                     <td style="text-align:right;color:#888">210M</td>
@@ -26175,7 +26189,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1357971&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ESOA</b></a>
+                        <a href="company.html?cik=1357971&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ESOA</b></a>
                     </td>
                     <td>Energy Services of America CORP</td>
                     <td style="text-align:right;color:#888">189M</td>
@@ -26539,7 +26553,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1058811&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>IMMR</b></a>
+                        <a href="company.html?cik=1058811&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>IMMR</b></a>
                     </td>
                     <td>IMMERSION CORP</td>
                     <td style="text-align:right;color:#888">166M</td>
@@ -26861,7 +26875,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=935419&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RICK</b></a>
+                        <a href="company.html?cik=935419&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RICK</b></a>
                     </td>
                     <td>RCI HOSPITALITY HOLDINGS, INC.</td>
                     <td style="text-align:right;color:#888">159M</td>
@@ -27792,7 +27806,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=64472&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GENC</b></a>
+                        <a href="company.html?cik=64472&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GENC</b></a>
                     </td>
                     <td>GENCOR INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">153M</td>
@@ -28016,7 +28030,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1713863&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RFL</b></a>
+                        <a href="company.html?cik=1713863&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RFL</b></a>
                     </td>
                     <td>Rafael Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">37M</td>
@@ -28240,7 +28254,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1667313&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ZDGE</b></a>
+                        <a href="company.html?cik=1667313&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ZDGE</b></a>
                     </td>
                     <td>Zedge, Inc.</td>
                     <td style="text-align:right;color:#888">32M</td>
@@ -28506,7 +28520,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1557798&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CIIT</b></a>
+                        <a href="company.html?cik=1557798&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CIIT</b></a>
                     </td>
                     <td>Tianci International, Inc.</td>
                     <td style="text-align:right;color:#888">16M</td>
@@ -28695,7 +28709,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=8177&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AAME</b></a>
+                        <a href="company.html?cik=8177&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AAME</b></a>
                     </td>
                     <td>ATLANTIC AMERICAN CORP</td>
                     <td style="text-align:right;color:#888">9M</td>
@@ -28933,7 +28947,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2085177&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>QRED</b></a>
+                        <a href="company.html?cik=2085177&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>QRED</b></a>
                     </td>
                     <td>QuasarEdge Acquisition Corp</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -29115,7 +29129,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=6951&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AMAT</b></a>
+                        <a href="company.html?cik=6951&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AMAT</b></a>
                     </td>
                     <td>APPLIED MATERIALS INC /DE</td>
                     <td style="text-align:right;color:#888">330.1B</td>
@@ -29570,7 +29584,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=936395&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CIEN</b></a>
+                        <a href="company.html?cik=936395&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CIEN</b></a>
                     </td>
                     <td>CIENA CORP</td>
                     <td style="text-align:right;color:#888">75.7B</td>
@@ -29913,7 +29927,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=56873&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KR</b></a>
+                        <a href="company.html?cik=56873&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KR</b></a>
                     </td>
                     <td>KROGER CO</td>
                     <td style="text-align:right;color:#888">46.1B</td>
@@ -30284,7 +30298,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1423221&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NX</b></a>
+                        <a href="company.html?cik=1423221&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NX</b></a>
                     </td>
                     <td>Quanex Building Products CORP</td>
                     <td style="text-align:right;color:#888">904M</td>
@@ -30627,7 +30641,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=788329&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>JOUT</b></a>
+                        <a href="company.html?cik=788329&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>JOUT</b></a>
                     </td>
                     <td>JOHNSON OUTDOORS INC</td>
                     <td style="text-align:right;color:#888">254M</td>
@@ -31124,7 +31138,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1077688&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HOFT</b></a>
+                        <a href="company.html?cik=1077688&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HOFT</b></a>
                     </td>
                     <td>HOOKER FURNISHINGS Corp</td>
                     <td style="text-align:right;color:#888">95M</td>
@@ -31488,7 +31502,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=6207&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AXR</b></a>
+                        <a href="company.html?cik=6207&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AXR</b></a>
                     </td>
                     <td>AMREP CORP.</td>
                     <td style="text-align:right;color:#888">82M</td>
@@ -31796,7 +31810,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=55529&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KEQU</b></a>
+                        <a href="company.html?cik=55529&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KEQU</b></a>
                     </td>
                     <td>KEWAUNEE SCIENTIFIC CORP /DE/</td>
                     <td style="text-align:right;color:#888">70M</td>
@@ -32209,7 +32223,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=58361&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LEE</b></a>
+                        <a href="company.html?cik=58361&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LEE</b></a>
                     </td>
                     <td>LEE ENTERPRISES, Inc</td>
                     <td style="text-align:right;color:#888">56M</td>
@@ -32503,7 +32517,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1490349&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PFX</b></a>
+                        <a href="company.html?cik=1490349&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PFX</b></a>
                     </td>
                     <td>PhenixFIN Corp</td>
                     <td style="text-align:right;color:#888">55M</td>
@@ -32755,7 +32769,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=723603&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CULP</b></a>
+                        <a href="company.html?cik=723603&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CULP</b></a>
                     </td>
                     <td>CULP INC</td>
                     <td style="text-align:right;color:#888">42M</td>
@@ -33105,7 +33119,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1649744&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DLTH</b></a>
+                        <a href="company.html?cik=1649744&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DLTH</b></a>
                     </td>
                     <td>DULUTH HOLDINGS INC.</td>
                     <td style="text-align:right;color:#888">30M</td>
@@ -33469,7 +33483,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1707910&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>REBN</b></a>
+                        <a href="company.html?cik=1707910&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>REBN</b></a>
                     </td>
                     <td>Reborn Coffee, Inc.</td>
                     <td style="text-align:right;color:#888">11M</td>
@@ -33770,7 +33784,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1524566&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>WLTH</b></a>
+                        <a href="company.html?cik=1524566&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>WLTH</b></a>
                     </td>
                     <td>WEALTHFRONT CORP</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -34099,7 +34113,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2094076&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OTAI</b></a>
+                        <a href="company.html?cik=2094076&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OTAI</b></a>
                     </td>
                     <td>Starlink AI Acquisition Corp</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -34316,7 +34330,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=711404&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>COO</b></a>
+                        <a href="company.html?cik=711404&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>COO</b></a>
                     </td>
                     <td>COOPER COMPANIES, INC.</td>
                     <td style="text-align:right;color:#888">12.2B</td>
@@ -34659,7 +34673,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1334933&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>UEC</b></a>
+                        <a href="company.html?cik=1334933&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>UEC</b></a>
                     </td>
                     <td>URANIUM ENERGY CORP</td>
                     <td style="text-align:right;color:#888">8.3B</td>
@@ -34897,7 +34911,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=912615&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>URBN</b></a>
+                        <a href="company.html?cik=912615&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>URBN</b></a>
                     </td>
                     <td>URBAN OUTFITTERS INC</td>
                     <td style="text-align:right;color:#888">4.8B</td>
@@ -35317,7 +35331,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1528849&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RH</b></a>
+                        <a href="company.html?cik=1528849&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RH</b></a>
                     </td>
                     <td>RH</td>
                     <td style="text-align:right;color:#888">3.1B</td>
@@ -35667,7 +35681,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1836833&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PL</b></a>
+                        <a href="company.html?cik=1836833&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PL</b></a>
                     </td>
                     <td>Planet Labs PBC</td>
                     <td style="text-align:right;color:#888">1.6B</td>
@@ -36073,7 +36087,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=885245&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BKE</b></a>
+                        <a href="company.html?cik=885245&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BKE</b></a>
                     </td>
                     <td>BUCKLE INC</td>
                     <td style="text-align:right;color:#888">1.5B</td>
@@ -36437,7 +36451,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1639723&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NAVN</b></a>
+                        <a href="company.html?cik=1639723&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NAVN</b></a>
                     </td>
                     <td>Navan, Inc.</td>
                     <td style="text-align:right;color:#888">1.4B</td>
@@ -36843,7 +36857,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1577526&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AI</b></a>
+                        <a href="company.html?cik=1577526&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AI</b></a>
                     </td>
                     <td>C3.ai, Inc.</td>
                     <td style="text-align:right;color:#888">1.2B</td>
@@ -37214,7 +37228,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=821002&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GIII</b></a>
+                        <a href="company.html?cik=821002&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GIII</b></a>
                     </td>
                     <td>G III APPAREL GROUP LTD /DE/</td>
                     <td style="text-align:right;color:#888">1.2B</td>
@@ -37557,7 +37571,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1576942&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SFIX</b></a>
+                        <a href="company.html?cik=1576942&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SFIX</b></a>
                     </td>
                     <td>Stitch Fix, Inc.</td>
                     <td style="text-align:right;color:#888">1.0B</td>
@@ -37844,7 +37858,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1005731&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>IDT</b></a>
+                        <a href="company.html?cik=1005731&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>IDT</b></a>
                     </td>
                     <td>IDT CORP</td>
                     <td style="text-align:right;color:#888">915M</td>
@@ -38117,7 +38131,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=69891&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>FIZZ</b></a>
+                        <a href="company.html?cik=69891&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>FIZZ</b></a>
                     </td>
                     <td>NATIONAL BEVERAGE CORP</td>
                     <td style="text-align:right;color:#888">800M</td>
@@ -38460,7 +38474,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1113809&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BBW</b></a>
+                        <a href="company.html?cik=1113809&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BBW</b></a>
                     </td>
                     <td>BUILD-A-BEAR WORKSHOP INC</td>
                     <td style="text-align:right;color:#888">650M</td>
@@ -38831,7 +38845,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=807863&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MITK</b></a>
+                        <a href="company.html?cik=807863&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MITK</b></a>
                     </td>
                     <td>MITEK SYSTEMS INC</td>
                     <td style="text-align:right;color:#888">598M</td>
@@ -39167,7 +39181,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=75288&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OXM</b></a>
+                        <a href="company.html?cik=75288&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OXM</b></a>
                     </td>
                     <td>OXFORD INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">373M</td>
@@ -39573,7 +39587,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=18498&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GCO</b></a>
+                        <a href="company.html?cik=18498&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GCO</b></a>
                     </td>
                     <td>GENESCO INC</td>
                     <td style="text-align:right;color:#888">255M</td>
@@ -40028,7 +40042,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1547459&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NGVC</b></a>
+                        <a href="company.html?cik=1547459&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NGVC</b></a>
                     </td>
                     <td>Natural Grocers by Vitamin Cottage, Inc.</td>
                     <td style="text-align:right;color:#888">247M</td>
@@ -40378,7 +40392,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1701758&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LOVE</b></a>
+                        <a href="company.html?cik=1701758&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LOVE</b></a>
                     </td>
                     <td>Lovesac Co</td>
                     <td style="text-align:right;color:#888">242M</td>
@@ -40784,7 +40798,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=23197&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CMTL</b></a>
+                        <a href="company.html?cik=23197&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CMTL</b></a>
                     </td>
                     <td>COMTECH TELECOMMUNICATIONS CORP /DE/</td>
                     <td style="text-align:right;color:#888">163M</td>
@@ -41022,7 +41036,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=798081&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LAKE</b></a>
+                        <a href="company.html?cik=798081&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LAKE</b></a>
                     </td>
                     <td>LAKELAND INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">132M</td>
@@ -41463,7 +41477,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1772921&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ONEW</b></a>
+                        <a href="company.html?cik=1772921&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ONEW</b></a>
                     </td>
                     <td>OneWater Marine Inc.</td>
                     <td style="text-align:right;color:#888">108M</td>
@@ -41680,7 +41694,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1792781&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CURV</b></a>
+                        <a href="company.html?cik=1792781&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CURV</b></a>
                     </td>
                     <td>Torrid Holdings Inc.</td>
                     <td style="text-align:right;color:#888">89M</td>
@@ -42114,7 +42128,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1495320&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VRA</b></a>
+                        <a href="company.html?cik=1495320&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VRA</b></a>
                     </td>
                     <td>Vera Bradley, Inc.</td>
                     <td style="text-align:right;color:#888">40M</td>
@@ -42492,7 +42506,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=54187&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MAYS</b></a>
+                        <a href="company.html?cik=54187&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MAYS</b></a>
                     </td>
                     <td>MAYS J W INC</td>
                     <td style="text-align:right;color:#888">21M</td>
@@ -42723,7 +42737,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1468327&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>RENT</b></a>
+                        <a href="company.html?cik=1468327&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>RENT</b></a>
                     </td>
                     <td>Rent the Runway, Inc.</td>
                     <td style="text-align:right;color:#888">15M</td>
@@ -43087,7 +43101,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1998781&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>IBAC</b></a>
+                        <a href="company.html?cik=1998781&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>IBAC</b></a>
                     </td>
                     <td>IB Acquisition Corp.</td>
                     <td style="text-align:right;color:#888">8M</td>
@@ -43297,7 +43311,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1045810&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NVDA</b></a>
+                        <a href="company.html?cik=1045810&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NVDA</b></a>
                     </td>
                     <td>NVIDIA CORP</td>
                     <td style="text-align:right;color:#888">4,000.0B</td>
@@ -43717,7 +43731,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=900075&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CPRT</b></a>
+                        <a href="company.html?cik=900075&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CPRT</b></a>
                     </td>
                     <td>COPART INC</td>
                     <td style="text-align:right;color:#888">35.7B</td>
@@ -43948,7 +43962,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1368622&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AVAV</b></a>
+                        <a href="company.html?cik=1368622&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AVAV</b></a>
                     </td>
                     <td>AeroVironment Inc</td>
                     <td style="text-align:right;color:#888">18.3B</td>
@@ -44249,7 +44263,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1474432&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>P</b></a>
+                        <a href="company.html?cik=1474432&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>P</b></a>
                     </td>
                     <td>Everpure, Inc.</td>
                     <td style="text-align:right;color:#888">17.0B</td>
@@ -44620,7 +44634,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1766502&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CHWY</b></a>
+                        <a href="company.html?cik=1766502&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CHWY</b></a>
                     </td>
                     <td>Chewy, Inc.</td>
                     <td style="text-align:right;color:#888">8.0B</td>
@@ -44998,7 +45012,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=16732&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CPB</b></a>
+                        <a href="company.html?cik=16732&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CPB</b></a>
                     </td>
                     <td>CAMPBELL'S Co</td>
                     <td style="text-align:right;color:#888">5.4B</td>
@@ -45271,7 +45285,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=812011&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MTN</b></a>
+                        <a href="company.html?cik=812011&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MTN</b></a>
                     </td>
                     <td>VAIL RESORTS INC</td>
                     <td style="text-align:right;color:#888">4.7B</td>
@@ -45663,7 +45677,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=56679&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KFY</b></a>
+                        <a href="company.html?cik=56679&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KFY</b></a>
                     </td>
                     <td>KORN FERRY</td>
                     <td style="text-align:right;color:#888">2.9B</td>
@@ -46027,7 +46041,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2030781&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SAIL</b></a>
+                        <a href="company.html?cik=2030781&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SAIL</b></a>
                     </td>
                     <td>SailPoint, Inc.</td>
                     <td style="text-align:right;color:#888">1.5B</td>
@@ -46412,7 +46426,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=107140&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>WLY</b></a>
+                        <a href="company.html?cik=107140&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>WLY</b></a>
                     </td>
                     <td>JOHN WILEY & SONS, INC.</td>
                     <td style="text-align:right;color:#888">1.5B</td>
@@ -46762,7 +46776,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=915779&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DAKT</b></a>
+                        <a href="company.html?cik=915779&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DAKT</b></a>
                     </td>
                     <td>DAKTRONICS INC /SD/</td>
                     <td style="text-align:right;color:#888">867M</td>
@@ -47126,7 +47140,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1826470&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>WOOF</b></a>
+                        <a href="company.html?cik=1826470&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>WOOF</b></a>
                     </td>
                     <td>Petco Health & Wellness Company, Inc.</td>
                     <td style="text-align:right;color:#888">262M</td>
@@ -47504,7 +47518,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1318484&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CTRN</b></a>
+                        <a href="company.html?cik=1318484&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CTRN</b></a>
                     </td>
                     <td>Citi Trends Inc</td>
                     <td style="text-align:right;color:#888">242M</td>
@@ -47868,7 +47882,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=65270&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MEI</b></a>
+                        <a href="company.html?cik=65270&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MEI</b></a>
                     </td>
                     <td>METHODE ELECTRONICS INC</td>
                     <td style="text-align:right;color:#888">238M</td>
@@ -48246,7 +48260,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=807882&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>JACK</b></a>
+                        <a href="company.html?cik=807882&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>JACK</b></a>
                     </td>
                     <td>JACK IN THE BOX INC</td>
                     <td style="text-align:right;color:#888">209M</td>
@@ -48547,7 +48561,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1634117&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BNED</b></a>
+                        <a href="company.html?cik=1634117&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BNED</b></a>
                     </td>
                     <td>Barnes & Noble Education, Inc.</td>
                     <td style="text-align:right;color:#888">206M</td>
@@ -48981,7 +48995,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=914122&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PPIH</b></a>
+                        <a href="company.html?cik=914122&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PPIH</b></a>
                     </td>
                     <td>Perma-Pipe International Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">175M</td>
@@ -49373,7 +49387,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=720500&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ASYS</b></a>
+                        <a href="company.html?cik=720500&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ASYS</b></a>
                     </td>
                     <td>AMTECH SYSTEMS INC</td>
                     <td style="text-align:right;color:#888">132M</td>
@@ -49632,7 +49646,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1132105&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SPWH</b></a>
+                        <a href="company.html?cik=1132105&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SPWH</b></a>
                     </td>
                     <td>SPORTSMAN'S WAREHOUSE HOLDINGS, INC.</td>
                     <td style="text-align:right;color:#888">122M</td>
@@ -50024,7 +50038,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1687932&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>JILL</b></a>
+                        <a href="company.html?cik=1687932&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>JILL</b></a>
                     </td>
                     <td>J.Jill, Inc.</td>
                     <td style="text-align:right;color:#888">118M</td>
@@ -50514,7 +50528,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=926423&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MIND</b></a>
+                        <a href="company.html?cik=926423&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MIND</b></a>
                     </td>
                     <td>MIND TECHNOLOGY, INC</td>
                     <td style="text-align:right;color:#888">74M</td>
@@ -50913,7 +50927,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=90168&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SIF</b></a>
+                        <a href="company.html?cik=90168&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SIF</b></a>
                     </td>
                     <td>SIFCO INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">68M</td>
@@ -51123,7 +51137,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1774675&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SKIL</b></a>
+                        <a href="company.html?cik=1774675&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SKIL</b></a>
                     </td>
                     <td>Skillsoft Corp.</td>
                     <td style="text-align:right;color:#888">66M</td>
@@ -51480,7 +51494,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=785557&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DLHC</b></a>
+                        <a href="company.html?cik=785557&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DLHC</b></a>
                     </td>
                     <td>DLH Holdings Corp.</td>
                     <td style="text-align:right;color:#888">52M</td>
@@ -51718,7 +51732,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1145255&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HNNA</b></a>
+                        <a href="company.html?cik=1145255&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HNNA</b></a>
                     </td>
                     <td>HENNESSY ADVISORS INC</td>
                     <td style="text-align:right;color:#888">49M</td>
@@ -51984,7 +51998,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=863894&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VERU</b></a>
+                        <a href="company.html?cik=863894&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VERU</b></a>
                     </td>
                     <td>VERU INC.</td>
                     <td style="text-align:right;color:#888">32M</td>
@@ -52208,7 +52222,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1677077&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ALZN</b></a>
+                        <a href="company.html?cik=1677077&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ALZN</b></a>
                     </td>
                     <td>Alzamend Neuro, Inc.</td>
                     <td style="text-align:right;color:#888">10M</td>
@@ -52488,7 +52502,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2044950&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BBTX</b></a>
+                        <a href="company.html?cik=2044950&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BBTX</b></a>
                     </td>
                     <td>Bambusa Therapeutics, Inc.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -52838,7 +52852,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2143673&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>UROY</b></a>
+                        <a href="company.html?cik=2143673&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>UROY</b></a>
                     </td>
                     <td>Uranium Royalty Corp.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -52873,7 +52887,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1571996&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DELL</b></a>
+                        <a href="company.html?cik=1571996&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DELL</b></a>
                     </td>
                     <td>Dell Technologies Inc.</td>
                     <td style="text-align:right;color:#888">39.2B</td>
@@ -53293,7 +53307,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=726958&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CASY</b></a>
+                        <a href="company.html?cik=726958&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CASY</b></a>
                     </td>
                     <td>CASEYS GENERAL STORES INC</td>
                     <td style="text-align:right;color:#888">19.1B</td>
@@ -53615,7 +53629,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1397187&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LULU</b></a>
+                        <a href="company.html?cik=1397187&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LULU</b></a>
                     </td>
                     <td>lululemon athletica inc.</td>
                     <td style="text-align:right;color:#888">17.6B</td>
@@ -53979,7 +53993,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1642896&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>IOT</b></a>
+                        <a href="company.html?cik=1642896&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>IOT</b></a>
                     </td>
                     <td>Samsara Inc.</td>
                     <td style="text-align:right;color:#888">12.7B</td>
@@ -54350,7 +54364,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1326380&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GME</b></a>
+                        <a href="company.html?cik=1326380&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GME</b></a>
                     </td>
                     <td>GameStop Corp.</td>
                     <td style="text-align:right;color:#888">9.0B</td>
@@ -54840,7 +54854,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1639300&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OLLI</b></a>
+                        <a href="company.html?cik=1639300&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OLLI</b></a>
                     </td>
                     <td>Ollie's Bargain Outlet Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">8.4B</td>
@@ -55239,7 +55253,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1638826&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TTAN</b></a>
+                        <a href="company.html?cik=1638826&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TTAN</b></a>
                     </td>
                     <td>ServiceTitan, Inc.</td>
                     <td style="text-align:right;color:#888">6.0B</td>
@@ -55610,7 +55624,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=730263&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>THO</b></a>
+                        <a href="company.html?cik=730263&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>THO</b></a>
                     </td>
                     <td>THOR INDUSTRIES INC</td>
                     <td style="text-align:right;color:#888">5.6B</td>
@@ -55659,7 +55673,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1734722&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PATH</b></a>
+                        <a href="company.html?cik=1734722&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PATH</b></a>
                     </td>
                     <td>UiPath, Inc.</td>
                     <td style="text-align:right;color:#888">4.8B</td>
@@ -56065,7 +56079,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1817358&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ASO</b></a>
+                        <a href="company.html?cik=1817358&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ASO</b></a>
                     </td>
                     <td>Academy Sports & Outdoors, Inc.</td>
                     <td style="text-align:right;color:#888">3.2B</td>
@@ -56569,7 +56583,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1676238&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BRZE</b></a>
+                        <a href="company.html?cik=1676238&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BRZE</b></a>
                     </td>
                     <td>Braze, Inc.</td>
                     <td style="text-align:right;color:#888">2.7B</td>
@@ -56933,7 +56947,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1020859&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>UNFI</b></a>
+                        <a href="company.html?cik=1020859&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>UNFI</b></a>
                     </td>
                     <td>UNITED NATURAL FOODS INC</td>
                     <td style="text-align:right;color:#888">2.2B</td>
@@ -57269,7 +57283,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1614178&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>YEXT</b></a>
+                        <a href="company.html?cik=1614178&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>YEXT</b></a>
                     </td>
                     <td>Yext, Inc.</td>
                     <td style="text-align:right;color:#888">715M</td>
@@ -57353,7 +57367,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=14707&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CAL</b></a>
+                        <a href="company.html?cik=14707&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CAL</b></a>
                     </td>
                     <td>CALERES INC</td>
                     <td style="text-align:right;color:#888">419M</td>
@@ -57682,7 +57696,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=895447&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SHOE</b></a>
+                        <a href="company.html?cik=895447&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SHOE</b></a>
                     </td>
                     <td>SHOE STATION GROUP INC</td>
                     <td style="text-align:right;color:#888">357M</td>
@@ -58137,7 +58151,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1520358&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MAMA</b></a>
+                        <a href="company.html?cik=1520358&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MAMA</b></a>
                     </td>
                     <td>Mama's Creations, Inc.</td>
                     <td style="text-align:right;color:#888">312M</td>
@@ -58557,7 +58571,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1046050&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TSBK</b></a>
+                        <a href="company.html?cik=1046050&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TSBK</b></a>
                     </td>
                     <td>TIMBERLAND BANCORP INC</td>
                     <td style="text-align:right;color:#888">309M</td>
@@ -58998,7 +59012,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1319947&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DBI</b></a>
+                        <a href="company.html?cik=1319947&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DBI</b></a>
                     </td>
                     <td>Designer Brands Inc.</td>
                     <td style="text-align:right;color:#888">83M</td>
@@ -59376,7 +59390,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2069785&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GLOO</b></a>
+                        <a href="company.html?cik=2069785&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GLOO</b></a>
                     </td>
                     <td>Gloo Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">76M</td>
@@ -59719,7 +59733,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1676047&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>NTRB</b></a>
+                        <a href="company.html?cik=1676047&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>NTRB</b></a>
                     </td>
                     <td>NutriBand Inc.</td>
                     <td style="text-align:right;color:#888">35M</td>
@@ -60062,7 +60076,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1557798&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CIIT</b></a>
+                        <a href="company.html?cik=1557798&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CIIT</b></a>
                     </td>
                     <td>Tianci International, Inc.</td>
                     <td style="text-align:right;color:#888">16M</td>
@@ -60265,7 +60279,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1358190&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ITP</b></a>
+                        <a href="company.html?cik=1358190&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ITP</b></a>
                     </td>
                     <td>IT TECH PACKAGING, INC.</td>
                     <td style="text-align:right;color:#888">3M</td>
@@ -60783,7 +60797,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2081690&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VECA</b></a>
+                        <a href="company.html?cik=2081690&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VECA</b></a>
                     </td>
                     <td>Vernal Capital Acquisition Corp.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -61014,7 +61028,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2083785&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SUNB</b></a>
+                        <a href="company.html?cik=2083785&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SUNB</b></a>
                     </td>
                     <td>Sunbelt Rentals Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -61476,7 +61490,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=74046&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ODC</b></a>
+                        <a href="company.html?cik=74046&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ODC</b></a>
                     </td>
                     <td>Oil-Dri Corp of America</td>
                     <td style="text-align:right;color:#888">414M</td>
@@ -61525,7 +61539,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2062583&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>MMED</b></a>
+                        <a href="company.html?cik=2062583&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>MMED</b></a>
                     </td>
                     <td>MiniMed Group, Inc.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -62071,7 +62085,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1640147&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SNOW</b></a>
+                        <a href="company.html?cik=1640147&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SNOW</b></a>
                     </td>
                     <td>Snowflake Inc.</td>
                     <td style="text-align:right;color:#888">73.5B</td>
@@ -62414,7 +62428,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1393052&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VEEV</b></a>
+                        <a href="company.html?cik=1393052&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VEEV</b></a>
                     </td>
                     <td>VEEVA SYSTEMS INC</td>
                     <td style="text-align:right;color:#888">42.6B</td>
@@ -62792,7 +62806,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=47217&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HPQ</b></a>
+                        <a href="company.html?cik=47217&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HPQ</b></a>
                     </td>
                     <td>HP INC</td>
                     <td style="text-align:right;color:#888">19.1B</td>
@@ -63149,7 +63163,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1261333&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DOCU</b></a>
+                        <a href="company.html?cik=1261333&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DOCU</b></a>
                     </td>
                     <td>DOCUSIGN, INC.</td>
                     <td style="text-align:right;color:#888">15.1B</td>
@@ -63527,7 +63541,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1528396&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>GWRE</b></a>
+                        <a href="company.html?cik=1528396&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>GWRE</b></a>
                     </td>
                     <td>Guidewire Software, Inc.</td>
                     <td style="text-align:right;color:#888">7.4B</td>
@@ -63765,7 +63779,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1583708&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>S</b></a>
+                        <a href="company.html?cik=1583708&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>S</b></a>
                     </td>
                     <td>SentinelOne, Inc.</td>
                     <td style="text-align:right;color:#888">5.1B</td>
@@ -64129,7 +64143,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1018840&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ANF</b></a>
+                        <a href="company.html?cik=1018840&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ANF</b></a>
                     </td>
                     <td>ABERCROMBIE & FITCH CO /DE/</td>
                     <td style="text-align:right;color:#888">4.2B</td>
@@ -64444,7 +64458,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=28917&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DDS</b></a>
+                        <a href="company.html?cik=28917&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DDS</b></a>
                     </td>
                     <td>DILLARD'S, INC.</td>
                     <td style="text-align:right;color:#888">3.5B</td>
@@ -64850,7 +64864,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=78239&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PVH</b></a>
+                        <a href="company.html?cik=78239&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PVH</b></a>
                     </td>
                     <td>PVH CORP. /DE/</td>
                     <td style="text-align:right;color:#888">3.4B</td>
@@ -65319,7 +65333,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1280263&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AMBA</b></a>
+                        <a href="company.html?cik=1280263&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AMBA</b></a>
                     </td>
                     <td>AMBARELLA INC</td>
                     <td style="text-align:right;color:#888">2.2B</td>
@@ -65753,7 +65767,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=919012&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AEO</b></a>
+                        <a href="company.html?cik=919012&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AEO</b></a>
                     </td>
                     <td>AMERICAN EAGLE OUTFITTERS INC</td>
                     <td style="text-align:right;color:#888">1.7B</td>
@@ -66159,7 +66173,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=744187&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>REX</b></a>
+                        <a href="company.html?cik=744187&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>REX</b></a>
                     </td>
                     <td>REX AMERICAN RESOURCES Corp</td>
                     <td style="text-align:right;color:#888">743M</td>
@@ -66439,7 +66453,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1327688&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>OOMA</b></a>
+                        <a href="company.html?cik=1327688&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>OOMA</b></a>
                     </td>
                     <td>OOMA INC</td>
                     <td style="text-align:right;color:#888">256M</td>
@@ -66831,7 +66845,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1590715&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AREC</b></a>
+                        <a href="company.html?cik=1590715&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AREC</b></a>
                     </td>
                     <td>American Resources Corp</td>
                     <td style="text-align:right;color:#888">64M</td>
@@ -67034,7 +67048,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1081745&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>INLX</b></a>
+                        <a href="company.html?cik=1081745&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>INLX</b></a>
                     </td>
                     <td>INTELLINETICS, INC.</td>
                     <td style="text-align:right;color:#888">36M</td>
@@ -67398,7 +67412,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1263364&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>COPR</b></a>
+                        <a href="company.html?cik=1263364&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>COPR</b></a>
                     </td>
                     <td>Idaho Copper Corp</td>
                     <td style="text-align:right;color:#888">13M</td>
@@ -67741,7 +67755,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1329606&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CETY</b></a>
+                        <a href="company.html?cik=1329606&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CETY</b></a>
                     </td>
                     <td>Clean Energy Technologies, Inc.</td>
                     <td style="text-align:right;color:#888">9M</td>
@@ -68077,7 +68091,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1960355&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>EXYN</b></a>
+                        <a href="company.html?cik=1960355&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>EXYN</b></a>
                     </td>
                     <td>Exyn Technologies, Inc.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -68756,7 +68770,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=2143673&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>UROY</b></a>
+                        <a href="company.html?cik=2143673&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>UROY</b></a>
                     </td>
                     <td>Uranium Royalty Corp.</td>
                     <td style="text-align:right;color:#888">-</td>
@@ -69071,7 +69085,7 @@ window.addEventListener('pageshow', function(e) {
                     <tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1108524&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CRM</b></a>
+                        <a href="company.html?cik=1108524&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CRM</b></a>
                     </td>
                     <td>Salesforce, Inc.</td>
                     <td style="text-align:right;color:#888">191.8B</td>
@@ -69575,7 +69589,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=29534&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DG</b></a>
+                        <a href="company.html?cik=29534&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DG</b></a>
                     </td>
                     <td>DOLLAR GENERAL CORP</td>
                     <td style="text-align:right;color:#888">21.1B</td>
@@ -69939,7 +69953,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1403568&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ULTA</b></a>
+                        <a href="company.html?cik=1403568&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ULTA</b></a>
                     </td>
                     <td>Ulta Beauty, Inc.</td>
                     <td style="text-align:right;color:#888">16.9B</td>
@@ -70401,7 +70415,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1089063&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DKS</b></a>
+                        <a href="company.html?cik=1089063&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DKS</b></a>
                     </td>
                     <td>DICK'S SPORTING GOODS, INC.</td>
                     <td style="text-align:right;color:#888">11.3B</td>
@@ -70863,7 +70877,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=14693&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>BF-A</b></a>
+                        <a href="company.html?cik=14693&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>BF-A</b></a>
                     </td>
                     <td>BROWN FORMAN CORP</td>
                     <td style="text-align:right;color:#888">9.0B</td>
@@ -71262,7 +71276,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1177609&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>FIVE</b></a>
+                        <a href="company.html?cik=1177609&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>FIVE</b></a>
                     </td>
                     <td>FIVE BELOW, INC</td>
                     <td style="text-align:right;color:#888">7.3B</td>
@@ -71696,7 +71710,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=48465&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>HRL</b></a>
+                        <a href="company.html?cik=48465&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>HRL</b></a>
                     </td>
                     <td>HORMEL FOODS CORP /DE/</td>
                     <td style="text-align:right;color:#888">6.3B</td>
@@ -72011,7 +72025,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1571123&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SAIC</b></a>
+                        <a href="company.html?cik=1571123&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SAIC</b></a>
                     </td>
                     <td>Science Applications International Corp</td>
                     <td style="text-align:right;color:#888">5.0B</td>
@@ -72389,7 +72403,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=100591&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>AGX</b></a>
+                        <a href="company.html?cik=100591&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>AGX</b></a>
                     </td>
                     <td>ARGAN INC</td>
                     <td style="text-align:right;color:#888">2.8B</td>
@@ -72830,7 +72844,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1412408&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PHR</b></a>
+                        <a href="company.html?cik=1412408&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PHR</b></a>
                     </td>
                     <td>Phreesia, Inc.</td>
                     <td style="text-align:right;color:#888">1.5B</td>
@@ -73243,7 +73257,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1856437&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>VSXY</b></a>
+                        <a href="company.html?cik=1856437&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>VSXY</b></a>
                     </td>
                     <td>Victoria's Secret & Co.</td>
                     <td style="text-align:right;color:#888">1.5B</td>
@@ -73642,7 +73656,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1568100&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>PD</b></a>
+                        <a href="company.html?cik=1568100&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>PD</b></a>
                     </td>
                     <td>PagerDuty, Inc.</td>
                     <td style="text-align:right;color:#888">1.4B</td>
@@ -74013,7 +74027,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1569345&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CXM</b></a>
+                        <a href="company.html?cik=1569345&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CXM</b></a>
                     </td>
                     <td>Sprinklr, Inc.</td>
                     <td style="text-align:right;color:#888">1.1B</td>
@@ -74377,7 +74391,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1092796&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>SWBI</b></a>
+                        <a href="company.html?cik=1092796&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>SWBI</b></a>
                     </td>
                     <td>SMITH & WESSON BRANDS, INC.</td>
                     <td style="text-align:right;color:#888">420M</td>
@@ -74783,7 +74797,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1409171&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TITN</b></a>
+                        <a href="company.html?cik=1409171&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TITN</b></a>
                     </td>
                     <td>Titan Machinery Inc.</td>
                     <td style="text-align:right;color:#888">389M</td>
@@ -75217,7 +75231,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1777393&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>CHPT</b></a>
+                        <a href="company.html?cik=1777393&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>CHPT</b></a>
                     </td>
                     <td>ChargePoint Holdings, Inc.</td>
                     <td style="text-align:right;color:#888">212M</td>
@@ -75637,7 +75651,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=885639&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>KSS</b></a>
+                        <a href="company.html?cik=885639&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>KSS</b></a>
                     </td>
                     <td>KOHLS Corp</td>
                     <td style="text-align:right;color:#888">200M</td>
@@ -75966,7 +75980,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1318008&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>ZUMZ</b></a>
+                        <a href="company.html?cik=1318008&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>ZUMZ</b></a>
                     </td>
                     <td>Zumiez Inc</td>
                     <td style="text-align:right;color:#888">177M</td>
@@ -76344,7 +76358,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=799288&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>LE</b></a>
+                        <a href="company.html?cik=799288&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>LE</b></a>
                     </td>
                     <td>LANDS' END, INC.</td>
                     <td style="text-align:right;color:#888">150M</td>
@@ -76834,7 +76848,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1328792&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TPCS</b></a>
+                        <a href="company.html?cik=1328792&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TPCS</b></a>
                     </td>
                     <td>TECHPRECISION CORP</td>
                     <td style="text-align:right;color:#888">45M</td>
@@ -77240,7 +77254,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=813298&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>DXLG</b></a>
+                        <a href="company.html?cik=813298&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>DXLG</b></a>
                     </td>
                     <td>DESTINATION XL GROUP, INC.</td>
                     <td style="text-align:right;color:#888">42M</td>
@@ -77702,7 +77716,7 @@ window.addEventListener('pageshow', function(e) {
                         </table></td></tr><tr class="company-row" onclick="toggleFacts(this)" style="cursor:pointer">
                     <td>
                         <span class="toggle-icon">&#9654;</span>
-                        <a href="company.html?cik=1524025&v=1798599634" onclick="event.stopPropagation()" class="company-link"><b>TLYS</b></a>
+                        <a href="company.html?cik=1524025&v=1798686048" onclick="event.stopPropagation()" class="company-link"><b>TLYS</b></a>
                     </td>
                     <td>TILLY'S, INC.</td>
                     <td style="text-align:right;color:#888">15M</td>
@@ -78046,23 +78060,9 @@ window.addEventListener('pageshow', function(e) {
                 </table>
             </div>
         </div>
-        <div class="card">
-            <div class="sync-header " onclick="toggleSync(this)" style="cursor:pointer">
-                <span class="sync-toggle">&#9654;</span>
-                <span style="color:#4CAF50;font-weight:bold">done</span>
-                <span class="meta">2026-12-03T04:00 — 2026-12-03 03:00</span>
-                <span class="meta">0 Firmen, 0 neue Facts</span>
-            </div>
-            <div class="sync-body" style="display:none">
-                <table class="details-table">
-                    <tr><th>Ticker</th><th>Unternehmen</th><th style="text-align:right">Public Float</th><th>Form</th><th>Zeitstempel</th></tr>
-                    <tr><td colspan="6" style="color:#aaa;text-align:center">Keine neuen Facts in diesem Lauf</td></tr>
-                </table>
-            </div>
-        </div>
 
 <div class="footer">
-    Seite generiert: 2026-12-30 04:00:34
+    Seite generiert: 2026-12-31 04:00:48
 </div>
 
 </div>
